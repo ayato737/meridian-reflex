@@ -17,6 +17,7 @@ An adaptive post-mock cognitive error engine for CAT 2026 aspirants — helping 
 </p>
 
 <p>
+  <img src="https://img.shields.io/badge/Top_30-Ace_the_Case_2026-D97706?style=flat-square" alt="Top 30 — Ace the Case 2026" />
   <img src="https://img.shields.io/badge/HTML5-Single_Bundle-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/JavaScript-Vanilla_ES6-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/CAT_2026-Prototype-0B2545?style=flat-square" alt="CAT 2026 Prototype" />
@@ -90,4 +91,5 @@ Students often check mock solutions immediately after a test, creating a false s
 ## Tech Stack & Context
 
 - **Stack:** Self-contained HTML5, CSS3, and modular ES6 JavaScript (`localStorage` persistence), hosted cleanly on Vercel (`vercel.json`).
-- **Case Context:** Built as an **Ace the Case 2026** submission (**NMIMS SummIT x AceMBA** — *Meridian Learning* client case).
+- **Competition Context:** **Top 30** in **Ace the Case 2026**, hosted by **NMIMS SummIT × AceMBA** (*Meridian Learning* client case).
+- **Credits:** Built by Team Eclipse ([@ayato737](https://github.com/ayato737) and teammates).
